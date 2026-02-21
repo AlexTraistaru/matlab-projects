@@ -1,0 +1,15 @@
+# MATLAB autosave files
+*.asv
+
+# Simulink generated cache/build files
+*.slxc
+slprj/
+
+# Editor settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+*.docx
